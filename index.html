@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trailer Park Boys Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">TPB</div>
+        <div>
+          <h1>Trailer Park Boys Guide</h1>
+          <p class="sub">Episode guide with search, filters, and notes.</p>
+        </div>
+      </div>
+
+      <div class="controls" role="search">
+        <label class="sr-only" for="q">Search episodes</label>
+        <input id="q" class="input" type="search" placeholder="Search title, season, episode, or description…" autocomplete="off" />
+
+        <label class="sr-only" for="season">Season</label>
+        <select id="season" class="select" aria-label="Season filter">
+          <option value="all">All seasons</option>
+        </select>
+
+        <button id="clear" class="btn" type="button">Clear</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="stats" aria-live="polite">
+      <div class="pill" id="count">0 episodes</div>
+      <div class="pill" id="activeFilters">No filters</div>
+    </section>
+
+    <section class="list" id="list" aria-label="Episode list"></section>
+
+    <section class="footer">
+      <h2>About this app</h2>
+      <p>
+        This is a fan-made guide app template. The episode descriptions included here are original short summaries
+        (not copied from any official source). You can add/edit episodes in <code>data/episodes.js</code>.
+      </p>
+      <p>
+        © 2026 Trailer Park Boys Guide (fan-made). Episode thumbnails in this app are generated placeholder images.
+        Trailer Park Boys and related names/characters are the property of their respective rights holders.
+        This project is unofficial and not affiliated with any rights holder.
+      </p>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
